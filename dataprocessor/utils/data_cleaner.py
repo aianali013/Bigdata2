@@ -103,7 +103,7 @@ def get_numeric_stats(df: pd.DataFrame) -> dict:
 
 def get_top_values(df: pd.DataFrame, top_n: int = 5) -> dict:
     """
-    Әр бағандағы ең жиі кездесетін top_n мәнді қайтарады.
+    Әр бағандағы праоаоарапоаооең жиі кездесетін top_n мәнді қайтарады.
     """
     result = {}
 
